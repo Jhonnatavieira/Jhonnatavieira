@@ -1,7 +1,7 @@
 <h1 align="center">Hello, I'm Jhonnata Vieira 👋</h1>
 
 <p align="center">
-  <em>Fullstack Developer • Backend Developer </em>
+  <em>Fullstack Developer</em>
 </p>
 
 ---
@@ -95,9 +95,10 @@ src="https://skillicons.dev/icons?i=mysql" />
 
 ### 💻 Tech Stack Highlights
 
-<div data-importer="stats" align="center">
-    <img height="180em" src="https://github-readme-stats-gray-nine-92.vercel.app/api?username=Jhonnatavieira&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" />
-  <img src="https://raw.githubusercontent.com/Jhonnatavieira/Jhonnatavieira/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=transparent&hide_border=false&order=2" height="150" alt="languages graph"  />
+<div>
+  <img height="180em" src="https://github-readme-stats-gray-nine-92.vercel.app/api?username=Jhonnatavieira&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" />
+  
+  <img height="180em" src="https://github-readme-stats-gray-nine-92.vercel.app/api/top-langs/?username=Jhonnatavieira&layout=compact&langs_count=7&theme=transparent&count_private=true" />
 </div>
 
 ###
